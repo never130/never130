@@ -1,151 +1,88 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:30363d&height=200&section=header&text=Ever&fontSize=80&fontColor=58a6ff&animation=fadeIn&fontAlignY=35&desc=Web%20Developer%20|%20Data%20Scientist%20|%20AI%20Developer&descSize=20&descAlignY=55&descAlign=50"/>
+<a href="https://everloza.dev/en"><img src="assets/banner.webp" width="100%" alt="Ever Loza, full stack software engineer. Web platforms, apps and AI automations."></a>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&vCenter=true&width=435&lines=Full+Stack+Web+Developer;Data+Scientist+%26+Analyst;Artificial+Intelligence+Developer;Always+learning+new+things...)](https://git.io/typing-svg)
+# Full Stack Software Engineer · Applied AI
 
-## About Me
+I worked five years in a factory in Río Grande, Tierra del Fuego, and trained in software during the night shifts. Today I build web platforms, business systems and AI automations that people use every day: in a restaurant's kitchen, in a hardware store and in public platforms for the province.
 
-I'm a **Web Developer**, **Data Scientist**, and **AI Developer** from Argentina 🇦🇷 with a **Technical Degree in Artificial Intelligence**. My passion lies at the intersection of web technologies, data analysis, and machine learning.
+I take a product from the first conversation to production: data model, API, interface, tests and deploy. I work from Argentina (UTC-3) and I'm **open to remote roles**.
 
-```python
-class Ever:
-    def __init__(self):
-        self.name = "Ever"
-        self.location = "Argentina 🇦🇷"
-        self.roles = ["Web Developer", "Data Scientist", "AI Developer"]
-        self.education = "Technical Degree in Artificial Intelligence"
-        self.languages = ["Spanish (Native)", "English"]
-        
-    def current_focus(self):
-        return [
-            "Building full-stack web applications",
-            "Developing machine learning models",
-            "Analyzing and visualizing data",
-            "Creating AI-powered solutions"
-        ]
-    
-    def life_motto(self):
-        return "Never stop learning 🚀"
-```
+[Portfolio](https://everloza.dev/en) · [LinkedIn](https://www.linkedin.com/in/never130/) · [CV](https://drive.google.com/file/d/1r7OP5OBwn26WGkD9vBNGvs8bR139UVCh/view?usp=sharing)
 
-- Currently working on **web applications** and **AI projects**
-- Always expanding my knowledge in **Deep Learning** and **MLOps**
-- I love solving complex problems with elegant solutions
-- Goal: Building technology that makes a difference
-- Fun fact: I can debug code faster with coffee ☕
-
----
-
-## Tech Stack & Tools
+## Projects people use
 
 <table>
 <tr>
-<td valign="top" width="33%">
-
-### Languages
-<img src="https://skillicons.dev/icons?i=python,javascript,typescript,java,r,html,css&perline=4" />
-
+<td width="50%" valign="top">
+<a href="https://everloza.dev/en/projects/conectar-tdf"><img src="assets/conectar-tdf.webp" alt="Conectar TDF home page"></a>
+<br><b><a href="https://everloza.dev/en/projects/conectar-tdf">Conectar TDF</a></b><br>
+Public platform where neighbors find services and trades in Tierra del Fuego, with no fees or middlemen. I was the technical lead.<br>
+<b>1,150+ registered users, 550+ services.</b>
 </td>
-<td valign="top" width="33%">
-
-### Frontend
-<img src="https://skillicons.dev/icons?i=react,vue,tailwind,bootstrap,nextjs,vite&perline=3" />
-
-</td>
-<td valign="top" width="33%">
-
-### Backend
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,spring,fastapi&perline=3" />
-
+<td width="50%" valign="top">
+<a href="https://everloza.dev/en/projects/polos-creativos"><img src="assets/polos-creativos.webp" alt="Polos Creativos home page"></a>
+<br><b><a href="https://everloza.dev/en/projects/polos-creativos">Polos Creativos</a></b><br>
+Sign-up platform for the province's free courses. People see what is on in their city and enroll online.<br>
+<b>5,000+ users.</b>
 </td>
 </tr>
 <tr>
-<td valign="top" width="33%">
-
-### AI & Data Science
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&perline=4" />
-<br>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
-
+<td valign="top">
+<a href="https://everloza.dev/en/projects/isidro-libre-gourmet"><img src="assets/isidro.webp" alt="Table management in the Isidro system"></a>
+<br><b><a href="https://everloza.dev/en/projects/isidro-libre-gourmet">Isidro Libre &amp; Gourmet</a></b><br>
+Runs a restaurant's orders, expenses and reports, and prints each table's order in the kitchen. React, TypeScript, Node.js, PostgreSQL.<br>
+<b>4,000+ table orders, 35 automated tests.</b>
 </td>
-<td valign="top" width="33%">
-
-### Databases
-<img src="https://skillicons.dev/icons?i=mongodb,postgresql,mysql,firebase,redis&perline=3" />
-<br>
-<img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white"/>
-
+<td valign="top">
+<a href="https://everloza.dev/en/projects/electroferro"><img src="assets/electroferro.webp" alt="ElectroFerro TDF online store"></a>
+<br><b><a href="https://everloza.dev/en/projects/electroferro">ElectroFerro TDF</a></b><br>
+Online hardware store with real stock, customer accounts and a panel for the seller. Next.js, TypeScript, Supabase.<br>
+<b>30 automated tests, 51 order checks on PostgreSQL.</b>
 </td>
-<td valign="top" width="33%">
-
-### Tools & DevOps
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,vercel,netlify&perline=4" />
-
+</tr>
+<tr>
+<td valign="top">
+<a href="https://everloza.dev/en/projects/el-dorado"><img src="assets/el-dorado.webp" alt="Interactive brick wagon demo"></a>
+<br><b><a href="https://everloza.dev/en/projects/el-dorado">El Dorado</a></b><br>
+Cameras read the number on each brick factory wagon and log it automatically. Built as a team, with me as lead developer. Python, FastAPI, YOLOv8, React.<br>
+<b>Write a number on the wagon and try it.</b>
+</td>
+<td valign="top">
+<a href="https://everloza.dev/en/projects/raiz-fueguina"><img src="assets/raiz-fueguina.webp" alt="Raíz Fueguina home page"></a>
+<br><b><a href="https://everloza.dev/en/projects/raiz-fueguina">Raíz Fueguina</a></b><br>
+Website for a 4x4 excursion company in Ushuaia, with the real routes on a map. Next.js, TypeScript, Leaflet.<br>
+<b>In Spanish, English and Portuguese.</b>
 </td>
 </tr>
 </table>
 
----
+[See all 20 projects](https://everloza.dev/en#projects)
 
-## 📊 GitHub Analytics
+## Problems behind those projects
 
-<a href="https://github.com/never130">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=never130&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9&include_all_commits=true"/>
-</a>
-<a href="https://github.com/never130">
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=never130&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8"/>
-</a>
-<a href="https://github.com/never130">
-<img src="https://github-readme-streak-stats-eight.vercel.app/?user=never130&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=1f6feb&currStreakLabel=c9d1d9&sideNums=58a6ff&dates=8b949e"/>
-</a>
+**Two people buy the last unit at the same time.** In ElectroFerro the purchase is settled inside the database, in one step: it locks the product, checks the stock and deducts the unit. One customer gets it and the other is told it is out of stock. If the connection drops and someone tries again, they get the same order back.
 
-## Connect With Me
+**The server is on the internet and the kitchen printer is not.** Reaching it from outside meant opening the restaurant's router. I turned it around: the server leaves each ticket in a queue and a small program at the restaurant collects it. If the printer fails, it retries.
 
-<p>
-<a href="https://linkedin.com/in/never130">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://instagram.com/radiocreep95">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-<a href="https://x.com/never130">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
-<a href="https://facebook.com/100074830557932">
-<img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white"/>
-</a>
-<a href="https://stackoverflow.com/users/never130">
-<img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stack-overflow&logoColor=white"/>
-</a>
-</p>
+**The same wagon shows up in many video frames.** Saving every reading would fill El Dorado's history with duplicates. The system groups the readings by number and keeps one record, with the photo where that number was read best.
 
----
+## AI you can try
 
-## Dev Philosophy
+- **[Number reader](https://everloza.dev/en/projects/el-dorado)**: a 20 KB neural network I trained for my portfolio. It runs in your browser and what you draw is not sent anywhere.
+- **[Portfolio assistant](https://everloza.dev/en)**: ask it about my work. It runs on Cloudflare Workers AI and answers from the same texts the site shows.
+- **[Expert System](https://politecnico-sistema-experto.vercel.app/)**: supports the assessment of respiratory diseases with editable medical rules and a machine learning model, and explains every result.
 
-```javascript
-const wisdom = {
-    code: "First, solve the problem. Then, write the code.",
-    learning: "The capacity to learn is a gift; the ability to learn is a skill; the willingness to learn is a choice.",
-    persistence: "It's not a bug, it's an undocumented feature.",
-    motivation: "Code is like humor. When you have to explain it, it's bad."
-};
+## Code you can read
 
-while (alive) {
-    eat();
-    sleep();
-    code();
-    repeat();
-}
-```
+- **[ElDorado](https://github.com/never130/ElDorado)**: Python, FastAPI, YOLOv8, OpenCV, React, MongoDB, WebSockets
+- **[Politecnico_Sistema_Experto](https://github.com/never130/Politecnico_Sistema_Experto)**: Python, Flask, scikit-learn, Next.js
 
----
+Government and client code is private. I'm happy to walk you through it on a call.
 
-<p>
-<img src="https://komarev.com/ghpvc/?username=never130&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS"/>
-<img src="https://img.shields.io/github/followers/never130?style=for-the-badge&color=238636&label=FOLLOWERS"/>
-</p>
+## What I work with
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:30363d&height=120&section=footer"/>
+**Web:** TypeScript, React, Next.js, Node.js, Express, Tailwind CSS<br>
+**Python and AI:** FastAPI, Flask, YOLOv8, OpenCV, scikit-learn, LLM integrations<br>
+**Data:** PostgreSQL, Supabase, MongoDB, Redis<br>
+**Delivery and quality:** Docker, GitHub Actions, Nginx, pytest, Jest, Vitest
+
+I have a technical degree in Data Science and Artificial Intelligence, and I co-founded [Inteligencia Fueguina](https://inteligencia-fueguina.com/en/), where we build software for businesses and the public sector.
