@@ -73,10 +73,9 @@ Website for a 4x4 excursion company in Ushuaia, with the real routes on a map. N
 
 ## Code you can read
 
-- **[ElDorado](https://github.com/never130/ElDorado)**: Python, FastAPI, YOLOv8, OpenCV, React, MongoDB, WebSockets
-- **[Politecnico_Sistema_Experto](https://github.com/never130/Politecnico_Sistema_Experto)**: Python, Flask, scikit-learn, Next.js
+**[Politecnico_Sistema_Experto](https://github.com/never130/Politecnico_Sistema_Experto)**: the expert system you can try above. Python, Flask, scikit-learn, Next.js.
 
-Government and client code is private. I'm happy to walk you through it on a call.
+Client and government code, El Dorado included, is private. I'm happy to walk you through it on a call.
 
 ## What I work with
 
